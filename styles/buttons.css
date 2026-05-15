@@ -20,6 +20,12 @@
 .btn:hover {
     --btn-bg-color: var(--brand-gradient);
     --btn-color: var(--surface-color);
+
+    -webkit-background-clip: initial;
+    background-clip: initial;
+    -webkit-text-fill-color: initial;
+
+    color: var(--btn-color);
 }
 
 .btn.btn-primary {
@@ -54,12 +60,24 @@
         background: var(--bg-color);
     }
 
-    &::after{
+    &::after {
         z-index: 1;
         content: attr(aria-label);
         background: var(--btn-bg-color);
         --webkit-background-clip: text;
         background-clip: text;
         color: transparent;
-    }  
+    }
+}
+
+@media (width >=80em) {
+    .btn-sm {
+        padding: .75rem 1.5rem;
+        font-size: var(--fs-base);
+    }
+
+    .btn-md {
+        padding: 1rem 2rem;
+        font-size: 1.125rem;
+    }
 }
