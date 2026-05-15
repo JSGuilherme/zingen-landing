@@ -82,6 +82,14 @@ a {
     text-decoration: none;
 }
 
+a:hover {
+    background: var(--brand-gradient);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}
+
 ul[role="list"] {
     list-style: none;
 }
